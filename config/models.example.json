@@ -1,0 +1,10 @@
+[
+  {
+    "model": "openai/gpt-6-luna",
+    "effort": "none"
+  },
+  {
+    "model": "anthropic/claude-opus-5.5",
+    "effort": "max"
+  }
+]

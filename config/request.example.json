@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "headers": {
+    "content-type": "application/json",
+    "Authorization": "Bearer t-o-k-e-n"
+  },
+  "data": {
+    "model": "$insert_name",
+    "temperature": 0.4,
+    "tool_choice": "auto",
+    "parallel_tool_calls": false,
+    "reasoning": {
+      "effort": "low"
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "superTool",
+          "description": "Ваша прекрасная тулза с описанием действия",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {}
+          }
+        }
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "Ваш большой и красивый промпт"
+      },
+      {
+        "role": "user",
+        "content": "Сообщение от пользователя"
+      }
+    ]
+  }
+}
